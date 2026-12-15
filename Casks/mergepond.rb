@@ -1,6 +1,6 @@
 cask "mergepond" do
-  version "1.4.1"
-  sha256 "4f22d73dbe0adfc3d5d9f58962a205ad80cc7e1954a14db236b191a8f566d57d"
+  version "1.4.2"
+  sha256 "fa3a34cfcc2a39c6c6c658a8151c27daf8b86e9e9d15db32a87294bc027e844b"
 
   url "https://api.mergepond.dev/releases/darwin/#{version}/Mergepond_#{version}_universal.dmg"
   name "Mergepond"
